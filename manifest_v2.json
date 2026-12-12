@@ -3,11 +3,13 @@
     "id": "com.komoridev.breakout",
     "restype": "quick_app",
     "name": "打砖块",
-    "description": "面向 Xiaomi Vela 手环的打砖块游戏，玩家通过移动挡板反弹小球击碎砖块、获取道具，支持闯关和无尽模式",
+    "description": "## 打砖块\n__专为小米穿戴设备打造的原生打砖块游戏__\n\n🧱 经典：左右移动挡板接球，砖块会掉落道具，清屏后自动补砖，分数和生命保留\n🎯 弹射：按住屏幕瞄准，松手连发一串球，砖块每轮下压一行，碰到底线游戏结束\n\n界面采用玻璃风格，有 5 套主题配色可选。挡板支持按键或触控条操控，对局中可开启屏幕常亮。轻点比分即可暂停，抬手就能来一局",
     "preview": [
-      "media/breakout-screenshout-1.png",
-      "media/breakout-screenshout-2.png",
-      "media/breakout-screenshout-3.png"
+      "media/breakout-cover.webp",
+      "media/breakout-view.png",
+      "media/breakout-view-band.png",
+      "media/breakout-view-rect.png",
+      "media/breakout-view-s5.png"
     ],
     "icon": "media/breakout-logo.png",
     "cover": "media/breakout-cover.png",
@@ -18,60 +20,187 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "官群",
+      "url": "https://qm.qq.com/q/utqTTl0tk6",
+      "icon": "chat-circle"
+    }
+  ],
   "downloads": {
-    "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.0.0.rpk",
-      "versionCode": 1,
+    "xmrw5": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "- 🎉 Hello Astrobox"
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "- 🎉 Hello Astrobox"
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
         }
       ]
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "- 🎉 Hello Astrobox"
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
         }
       ]
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "- 🎉 Hello Astrobox"
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.0.0.rpk",
-      "versionCode": 1,
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "- 🎉 Hello Astrobox"
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
         }
       ]
     }
