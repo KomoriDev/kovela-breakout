@@ -25,14 +25,23 @@
       "title": "官群",
       "url": "https://qm.qq.com/q/utqTTl0tk6",
       "icon": "chat-circle"
+    },
+    {
+      "title": "排行榜",
+      "url": "https://kovela.komoridevs.icu/rank",
+      "icon": "align-left"
     }
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -40,10 +49,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -51,10 +64,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -62,10 +79,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -73,10 +94,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -84,10 +109,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -95,10 +124,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -106,10 +139,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -117,10 +154,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -128,10 +169,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -139,10 +184,14 @@
       ]
     },
     "xmws3": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -150,10 +199,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -161,10 +214,14 @@
       ]
     },
     "xmws441": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -172,10 +229,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -183,10 +244,14 @@
       ]
     },
     "xmws541": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -194,10 +259,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.1.0.rpk",
-      "versionCode": 2,
+      "version": "1.2.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.1.0",
           "content": "- ✨ 新增「弹射」模式：瞄准后连发一串球，击碎带数字的方块、圆、菱形和三角砖，吃绿圈加球（最多 50 颗）\n- ✨ 新增 5 套背景主题：星夜蓝、霓虹紫、极光青、酒红、石墨灰\n- ✨ 新增「屏幕常亮」开关（默认关闭），只在对局中生效，设置自动保存\n- 💄 换成玻璃风格界面：首页左右滑动切换模式，暂停和结算改为全屏，关于和设置改为浮层\n- 🔥 移除 100 关闯关模式，无尽模式改名为「经典」，原有存档保留\n- ⚡️ 拖动挡板时立即跟手，只重绘受影响的部分，空闲时停止刷新画面\n- 🐛 改为轻点比分栏暂停"
@@ -205,5 +274,14 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "Kovela"
+        }
+      ]
+    }
+  }
 }
