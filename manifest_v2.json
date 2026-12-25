@@ -34,10 +34,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -49,10 +53,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -64,10 +72,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -79,10 +91,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -94,10 +110,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -109,10 +129,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -124,10 +148,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -139,10 +167,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -154,10 +186,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -169,10 +205,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -184,10 +224,14 @@
       ]
     },
     "xmws3": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -199,10 +243,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -214,10 +262,14 @@
       ]
     },
     "xmws441": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -229,10 +281,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -244,10 +300,14 @@
       ]
     },
     "xmws541": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
@@ -259,10 +319,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.komoridev.breakout.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.breakout.release.1.3.0.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增自动存档：暂停、退出对局或切换到后台时自动保存进度，经典和弹射模式独立存档，互不影响\n - 💾 支持断点续玩：保留分数、生命、砖块血量、道具效果及小球飞行状态，下次打开即可接着玩\n - 💄 优化交互体验：首页新增「继续游戏」提示，读档后默认暂停，准备好再继续\n - ⚡️ 优化弹射模式性能：减少大量小球同时飞行、碰撞及落地时的卡顿，让后期对局更加流畅"
+        },
         {
           "version": "1.2.0",
           "content": "- ⚡️ 优化弹射瞄准跟手性，拖动时减少渲染负担\n- 💄 优化弹射砖块样式\n- ✨ 接入 Kovela 排行榜服务"
